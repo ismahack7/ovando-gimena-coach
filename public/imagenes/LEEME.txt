@@ -1,0 +1,2 @@
+Guardá acá las fotos de antes y después (ej: antes1.jpg, despues1.jpg).
+Luego pegá las rutas en src/data/content.js, por ejemplo: /imagenes/antes1.jpg
